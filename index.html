@@ -1,0 +1,646 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ohnera - The Next Era of Movement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600&family=Poppins:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header {
+  background-color: var(--color-dark-bg);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo img {
+  width: 84px;
+  height: 32px;
+}
+.header__nav-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.header__nav ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.header__nav a {
+  font-size: 16px;
+  line-height: 24px;
+  transition: color 0.3s;
+}
+.header__nav a:hover {
+  color: var(--color-primary);
+}
+.header__button {
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  padding: 4px 10px;
+  border-radius: 100px;
+  transition: background-color 0.3s, color 0.3s;
+}
+.header__button:hover {
+  background-color: transparent;
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none; /* Hiding nav on mobile for simplicity */
+  }
+}
+
+/* CSS for section section:hero */
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.hero__content {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  align-items: flex-start;
+}
+.hero__text-column {
+  flex: 1;
+  min-width: 0;
+}
+.hero__desc-column {
+  flex: 1;
+  min-width: 0;
+  padding-top: 12px; /* Visual alignment adjustment */
+}
+.hero__title {
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.72px;
+}
+.hero__description {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.hero__image {
+  width: 100%;
+  border-radius: 16px;
+}
+@media (max-width: 992px) {
+  .hero__title {
+    font-size: 52px;
+  }
+  .hero__content {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .hero__desc-column {
+    padding-top: 0;
+  }
+}
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:vision */
+.vision {
+  background-image: url('images/03b449aff7b881d457209ef880315e4405ad5be1.png');
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.vision__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 768px;
+}
+.vision__title {
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.72px;
+}
+.vision__subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .vision__title {
+    font-size: 52px;
+  }
+}
+@media (max-width: 480px) {
+  .vision__title {
+    font-size: 40px;
+  }
+  .vision__subtitle {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:features */
+.features {
+  background-color: var(--color-primary-dark);
+}
+.features__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.features__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  max-width: 768px;
+}
+.features__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.52px;
+}
+.features__subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+.feature-item__image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.feature-item__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.feature-item__title {
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.28px;
+}
+.feature-item__text {
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 992px) {
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 580px) {
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+  .features__title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:transformation */
+.transformation {
+  background-image: url('images/8caea54cb999d36b46b6c6dee6c39ebd18c4b4f1.png');
+}
+.transformation__container {
+  display: flex;
+  justify-content: flex-start;
+}
+.transformation__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 768px;
+}
+.transformation__tagline {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.transformation__title {
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.72px;
+}
+.transformation__text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .transformation__title {
+    font-size: 52px;
+  }
+}
+@media (max-width: 480px) {
+  .transformation__title {
+    font-size: 40px;
+  }
+  .transformation__text {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:motion */
+.motion {
+  background-color: var(--color-primary-dark);
+  text-align: center;
+}
+.motion__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 768px;
+}
+.motion__title {
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.72px;
+}
+.motion__text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .motion__title {
+    font-size: 52px;
+  }
+}
+@media (max-width: 480px) {
+  .motion__title {
+    font-size: 40px;
+  }
+  .motion__text {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact {
+  background-color: var(--color-dark-bg-alt);
+}
+.contact__container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact__content {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+}
+.contact__header-column {
+  flex: 1.4; /* Corresponds to 700px vs 500px width ratio */
+}
+.contact__info-column {
+  flex: 1;
+  padding-top: 8px;
+}
+.contact__title {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.52px;
+}
+.contact__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.contact-item__icon {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+}
+.contact-item__text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-item__title {
+  font-size: 22px;
+  line-height: 1.4;
+  letter-spacing: -0.22px;
+}
+.contact-item__link,
+.contact-item__desc {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.contact-item__link {
+  text-decoration: underline;
+}
+.contact__image {
+  width: 100%;
+  border-radius: 16px;
+}
+@media (max-width: 992px) {
+  .contact__content {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .contact__title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer {
+  background-color: var(--color-dark-bg);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.footer__container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.footer__logo img {
+  width: 84px;
+  height: 32px;
+}
+.footer__nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footer__nav a {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.footer__social {
+  min-width: 84px; /* To balance the logo */
+}
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer__divider {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 100%;
+}
+.footer__credits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.footer__legal-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+@media (max-width: 992px) {
+  .footer__top {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .footer__nav ul {
+    gap: 24px;
+  }
+}
+@media (max-width: 768px) {
+  .footer__credits {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="header">
+  <div class="container header__container">
+    <a href="#" class="header__logo">
+      <img src="images/f4d241c777c75855e155f37450fbc0656a527dc3.png" alt="Company Logo">
+    </a>
+    <div class="header__nav-wrapper">
+      <nav class="header__nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#motion">Updates</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="header__button">Contact Us</a>
+    </div>
+  </div>
+</header>
+<section id="hero" class="section">
+  <div class="container hero__container">
+    <div class="hero__content">
+      <div class="hero__text-column">
+        <h1 class="hero__title">The next era of movement.</h1>
+      </div>
+      <div class="hero__desc-column">
+        <p class="hero__description">We are building the logistics and mobility infrastructure for fast-growing economies. From cargo transport to autonomous delivery and intelligent routing, Ohnera is creating systems that move goods and people faster, cleaner, and more efficiently.</p>
+      </div>
+    </div>
+    <div class="hero__image-wrapper">
+      <img src="images/92167014fe6ed5da75f5d5b8fdf900bf53eb7e50.png" alt="A modern red truck representing the next era of movement" class="hero__image">
+    </div>
+  </div>
+</section>
+<section id="vision" class="section section-bg-image vision">
+  <div class="container vision__container">
+    <h2 class="vision__title">Mobility for Tomorrow</h2>
+    <p class="vision__subtitle">We envision a world where logistics and mobility evolve with the pace of economic growth.</p>
+  </div>
+</section>
+<section id="solutions" class="section features">
+  <div class="container features__container">
+    <div class="features__header">
+      <h2 class="features__title">What We’re Building</h2>
+      <p class="features__subtitle">Smarter, faster, connected logistics for the world’s growth markets</p>
+    </div>
+    <div class="features__grid">
+      <div class="feature-item">
+        <img src="images/82d8ca356178bcbdd85d2b3df1557048d987f9a3.png" alt="Cargo trucks in a dusty environment" class="feature-item__image">
+        <div class="feature-item__content">
+          <h3 class="feature-item__title">Next-generation cargo networks</h3>
+          <p class="feature-item__text">Modern cargo transport systems designed for cities and remote areas</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <img src="images/ec47d682a0dd277af1a848e515d927866d89df0a.png" alt="People unloading goods from a van" class="feature-item__image">
+        <div class="feature-item__content">
+          <h3 class="feature-item__title">Efficient Delivery at Scale</h3>
+          <p class="feature-item__text">Smart delivery systems that cut delays, reduce costs, and keep goods moving day and night.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <img src="images/0af4dc6e9adbcc7907a152689435bbbc9b1459b9.png" alt="A person on a delivery motorcycle" class="feature-item__image">
+        <div class="feature-item__content">
+          <h3 class="feature-item__title">Intelligent routing engines</h3>
+          <p class="feature-item__text">Real-time platforms that adapt instantly to traffic, weather, and shifting demand.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <img src="images/c4af751cc5b0fad993827850569c9895345ec5f8.png" alt="Team collaborating over a map" class="feature-item__image">
+        <div class="feature-item__content">
+          <h3 class="feature-item__title">Infrastructure integration</h3>
+          <p class="feature-item__text">Solutions designed to fit local realities, bridging the gap between existing systems and future needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section section-bg-image transformation">
+  <div class="container transformation__container">
+    <div class="transformation__content">
+      <p class="transformation__tagline">Why Now?</p>
+      <h2 class="transformation__title">Time for Transformation</h2>
+      <p class="transformation__text">Infrastructure gaps slow growth in emerging markets. The demand for reliable, scalable logistics has never been higher, and the technology to deliver it is finally here.</p>
+    </div>
+  </div>
+</section>
+<section id="motion" class="section motion">
+  <div class="container motion__container">
+    <h2 class="motion__title">We’re in motion</h2>
+    <p class="motion__text">Partnerships are forming, pilots are planned, and the foundation is being laid for a network that redefines how goods and people move.</p>
+  </div>
+</section>
+<section id="contact" class="section contact">
+  <div class="container contact__container">
+    <div class="contact__content">
+      <div class="contact__header-column">
+        <h2 class="contact__title">Get in Touch</h2>
+      </div>
+      <div class="contact__info-column">
+        <ul class="contact__list">
+          <li class="contact-item">
+            <img src="images/9214_49857.svg" alt="Email icon" class="contact-item__icon">
+            <div class="contact-item__text">
+              <h3 class="contact-item__title">Email</h3>
+              <a href="mailto:founder@ohnera.com" class="contact-item__link">founder@ohnera.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <img src="images/9214_49862.svg" alt="Phone icon" class="contact-item__icon">
+            <div class="contact-item__text">
+              <h3 class="contact-item__title">Let’s Talk</h3>
+              <p class="contact-item__desc">We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+            </div>
+          </li>
+          <li class="contact-item">
+            <img src="images/9214_49867.svg" alt="Location icon" class="contact-item__icon">
+            <div class="contact-item__text">
+              <h3 class="contact-item__title">Where We Build</h3>
+              <p class="contact-item__desc">Based in California. Building globally.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="contact__image-wrapper">
+      <img src="images/3ce774915ca81d4b5251ca1d2c6d5a0ad30dbb35.png" alt="A red truck with Ohnera logo on a road at sunset" class="contact__image">
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__top">
+      <a href="#" class="footer__logo">
+        <img src="images/f4d241c777c75855e155f37450fbc0656a527dc3.png" alt="Company Logo">
+      </a>
+      <nav class="footer__nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#motion">Updates</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="footer__social">
+        <!-- Social links would go here -->
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <hr class="footer__divider">
+      <div class="footer__credits">
+        <p>© 2025 Ohnera. All rights reserved.</p>
+        <div class="footer__legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
